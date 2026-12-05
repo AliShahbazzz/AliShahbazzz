@@ -27,66 +27,71 @@
 
 ## About
 
-I'm a Software Engineer with 5+ years of experience building production-grade software across frontend, backend, and cloud infrastructure.
+I'm a Software Engineer with 5+ years of experience building software products across full-stack development, backend engineering, and application architecture, with a growing focus on **AI engineering and LLM-powered systems**.
 
-My work spans application architecture, scalable APIs, distributed workflows, performance optimization, and AI-powered applications. I enjoy working across the entire software development lifecycle — from understanding business problems and designing systems to implementation, deployment, and optimization.
+My professional experience spans B2B commerce and advertising technology, where I've worked on SaaS platforms, data-driven applications, API integrations, and scalable application architectures. I enjoy working across the engineering lifecycle — from understanding product and business requirements to designing systems, implementing services, integrating platforms, and improving performance.
 
-I believe good engineering is about solving the right problems with simple, maintainable, and scalable solutions.
+More recently, I've been focused on building intelligent applications and exploring the engineering behind them: agentic workflows, retrieval-augmented generation, LLM evaluation, prompt optimization, and context-aware systems. I'm particularly interested in going beyond API integration to understanding how AI systems can be evaluated, optimized, and made reliable in real-world applications.
 
 ---
 
 ## Selected Engineering Work
 
-### AI-Powered Applications & Agent Systems
+### AI & LLM Engineering
 
-Built a conversational AI assistant combining modern application architecture with LLM-powered agent workflows.
+Building intelligent applications and exploring the engineering principles behind reliable, context-aware AI systems.
 
-- Designed streaming interactions using Server-Sent Events.
-- Integrated LangGraph to orchestrate agents, tools, and multi-step workflows.
-- Developed application and backend integrations connecting user interactions with AI capabilities.
+- Developed conversational AI applications with streaming responses, retrieval-augmented generation, and context-aware interactions.
+- Built agentic workflows using LangGraph, tool orchestration, and multi-step execution.
+- Implemented hybrid retrieval pipelines combining keyword search, vector embeddings, and cross-encoder reranking.
+- Developed an automated system-prompt optimizer using **GEPA** and LLM-as-a-Judge evaluation across correctness, response format, hallucination, and task completion — achieving a **0.94 weighted score across a 97-case WhatsApp data-extraction benchmark**.
+- Explored evaluation-driven prompt improvement, context management, and systematic measurement of LLM quality.
 
-`React` `TypeScript` `Python` `LangGraph` `SSE`
+`Python` `LangGraph` `LangChain` `OpenAI` `Azure OpenAI` `GEPA` `RAG` `Embeddings` `OpenSearch`
 
-### B2B Commerce Platform
+### Full-Stack Product Engineering
 
-Contributed to re-architecting a B2B commerce SaaS platform, working across frontend applications, backend services, and system integrations.
+Building and evolving end-to-end software products across user experiences, backend services, and business workflows.
 
-- Developed modular application architecture using React and Next.js.
-- Built backend services and APIs using NestJS.
-- Worked on reusable modules, application boundaries, and scalable business workflows.
+- Developed SaaS applications across B2B commerce and advertising technology.
+- Built business workflows, data-driven interfaces, reporting capabilities, and reusable application modules.
+- Worked across frontend and backend layers to deliver complete product capabilities.
+- Integrated third-party platforms and APIs to extend product functionality and connect business systems.
 
-`Next.js` `React` `TypeScript` `NestJS` `MySQL`
+`JavaScript` `TypeScript` `React` `Next.js` `Node.js` `NestJS`
 
-### Backend Systems & API Engineering
+### Backend Engineering & Distributed Systems
 
-Designed and developed backend services powering business applications, integrations, and data-driven workflows.
+Designing backend services and asynchronous workflows with a focus on reliability, scalability, and maintainability.
 
-- Built REST APIs and backend services using NestJS and FastAPI.
-- Worked with relational and NoSQL databases across different application requirements.
-- Developed integrations between external services, application layers, and business systems.
-- Explored AI-powered workflows, data retrieval, and search using OpenSearch.
+- Designed REST APIs, backend services, and data-processing workflows.
+- Worked with relational and NoSQL databases, selecting storage patterns based on application requirements.
+- Implemented asynchronous processing, queue-based architectures, retries, rate limiting, and dead-letter handling.
+- Built integrations around webhooks, external services, and event-driven workflows.
 
-`Node.js` `NestJS` `Python` `FastAPI` `MySQL` `MongoDB` `DynamoDB` `OpenSearch`
+`Node.js` `NestJS` `Python` `FastAPI` `PostgreSQL` `MySQL` `MongoDB` `DynamoDB` `Redis`
 
-### Application Architecture & Performance Engineering
+### Software Architecture & Performance Engineering
 
-Designed application architectures and led optimization initiatives for production systems.
+Designing application architectures that support maintainability, independent development, and efficient delivery.
 
-- Architected a monorepo-based micro-frontend ecosystem supporting independently developed applications.
-- Implemented Webpack Module Federation and shared dependency management.
-- Reduced initial application load time by **80%** and bundle size by **25%** through performance optimization.
+- Architected Nx monorepos and micro-frontend ecosystems using Webpack Module Federation.
+- Designed shared libraries, application boundaries, and reusable engineering foundations across multiple applications.
+- Reduced initial application load time by **80%** and bundle size by **25%** through performance and build optimizations.
+- Worked on dependency management, code splitting, and application delivery strategies.
 
-`Nx` `Webpack` `Module Federation` `React` `TypeScript`
+`Nx` `Webpack` `Module Federation` `Vite` `Rollup` `TypeScript`
 
-### Desktop Applications & ERP Integrations
+### Integrations, Cloud & Platform Engineering
 
-Developed a desktop application bridging modern web technologies with Tally ERP workflows.
+Connecting applications with external platforms and building the infrastructure needed to operate them.
 
-- Built desktop application interfaces using React and Electron.
-- Integrated application workflows with Tally ERP.
-- Worked on communication between desktop applications, backend services, and external systems.
+- Integrated commerce platforms, advertising services, payment gateways, and ERP systems.
+- Implemented payment workflows, webhook handling, and API-based service integrations.
+- Developed desktop application workflows bridging web technologies with enterprise software.
+- Worked with cloud infrastructure, containerization, application deployment, and delivery pipelines.
 
-`React` `Electron` `Node.js` `Tally ERP`
+`AWS` `Google Cloud` `Docker` `Electron` `Razorpay` `REST APIs` `GitHub Actions`
 
 ---
 
